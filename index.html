@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Métadonnées -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - MENEGHINI Gabriel</title>
+    <link rel="icon" href="Images/iut.png" type="image/png">
+    
+    <!-- Lien vers le CSS -->
+    <link rel="stylesheet" href="css/steele.css">
+</head>
+<body>
+    
+    <!-- FOND ANIMÉ avec dégradé -->
+    <div class="background-animation"></div>
+    
+    <!-- BARRE DE NAVIGATION FIXE -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <!-- Logo / Nom -->
+            <div class="nav-logo">
+                <img src="Images/iut.png" alt="Logo IUT" class="logo-img">
+                <span class="logo-text">Gabriel MENEGHINI</span>
+            </div>
+            
+            <!-- Menu de navigation -->
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link active" data-section="accueil">
+                    <span class="nav-icon">🏠</span> Accueil
+                </a></li>
+                <li><a href="#parcours" class="nav-link" data-section="parcours">
+                    <span class="nav-icon">📚</span> Parcours
+                </a></li>
+                <li><a href="#experience" class="nav-link" data-section="experience">
+                    <span class="nav-icon">💼</span> Expériences
+                </a></li>
+                <li><a href="#competences" class="nav-link" data-section="competences">
+                    <span class="nav-icon">🛠️</span> Compétences
+                </a></li>
+                <li><a href="#softskills" class="nav-link" data-section="softskills">
+                    <span class="nav-icon">🌟</span> Soft Skills
+                </a></li>
+                <li><a href="#passions" class="nav-link" data-section="passions">
+                    <span class="nav-icon">🎯</span> Passions
+                </a></li>
+            </ul>
+            
+            <!-- Bouton menu mobile -->
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- CONTENEUR PRINCIPAL -->
+    <main class="main-container">
+        
+        <!-- ==================== SECTION ACCUEIL ==================== -->
+        <section id="accueil" class="content-section active">
+            <div class="section-container">
+                
+                <!-- Carte de présentation principale -->
+                <div class="glass-card hero-card">
+                    <div class="hero-content">
+                        <!-- Photo de profil -->
+                        <div class="profile-photo">
+                            <img src="Images/photo_profil_real.jpeg" alt="Photo Gabriel MENEGHINI" class="profile-img">
+                        </div>
+                        
+                        <!-- Informations principales -->
+                        <h1 class="hero-title">Gabriel MENEGHINI</h1>
+                        <p class="hero-subtitle">Étudiant en BUT Réseaux & Télécommunications</p>
+                        <p class="hero-location">
+                            <a href="https://www.google.com/maps/place/IUT+de+La+R%C3%A9union/data=!4m7!3m6!1s0x2182a0a81161303d:0x9412d31dbb3d2bdd!8m2!3d-21.341648!4d55.4904294!16s%2Fg%2F1tcvlcfs!19sChIJPTBhEaiggiER3Ss9ux3TEpQ?authuser=0&hl=en&rclk=1" target="_blank" rel="noopener">
+                                📍 Université de La Réunion
+                            </a>
+                        </p>
+                        
+                        <!-- Boutons d'action -->
+                        <div class="hero-buttons">
+                            <a href="https://www.instagram.com/gabiii_mng/" class="btn-primary">
+                                <span>📧</span> Me contacter
+                            </a>
+                            <a href="#parcours" class="btn-secondary" data-section="parcours">
+                                <span>🔍</span> Découvrir mon profil
+                            </a>
+                        </div>
+                        
+                        <!-- Informations de contact -->
+                        <div class="contact-chips">
+                            <a href="https://www.bing.com/ck/a?!&&p=320672cda6606be0e288fad5d25335930efb1a1803fc862f1585a78204029d9bJmltdHM9MTc2ODc4MDgwMA&ptn=3&ver=2&hsh=4&fclid=25dec03e-fd4d-6dac-0b56-d2a3fcf96cd3&psq=gmail&u=a1aHR0cHM6Ly9tYWlsLmdvb2dsZS5jb20vbWFpbD9obD1mcg" class="chip chip-link">
+                                📧 g.meneghini@rt-iut.re
+                            </a>
+                            <span class="chip">📱 +262 06 92 69 72 08</span>
+                            <a href="https://www.linkedin.com/in/gabriel-meneghini-536849393/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BgAF9bC%2FWRSio7QhXY1lbeQ%3D%3D" target="_blank" rel="noopener" class="chip chip-link">
+                                🌐 LinkedIn, Gabriel Meneghini
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Grille de cartes "À propos" -->
+                <div class="about-grid">
+                    <div class="glass-card small-card">
+                        <div class="card-icon">🎓</div>
+                        <h3>Formation</h3>
+                        <p>BUT Réseaux & Télécommunications à l'Université de La Réunion</p>
+                    </div>
+                    
+                    <div class="glass-card small-card">
+                        <div class="card-icon">💻</div>
+                        <h3>Spécialité</h3>
+                        <p>Cybersécurité & Réseaux Opérateurs et Multimédia </p>
+                    </div>
+                    
+                    <div class="glass-card small-card">
+                        <div class="card-icon">🚀</div>
+                        <h3>Objectif</h3>
+                        <p>Devenir Ingénieur</p>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+        
+        <!-- ==================== SECTION PARCOURS ==================== -->
+        <section id="parcours" class="content-section">
+            <div class="section-container">
+                
+                <!-- Titre de la section -->
+                <div class="section-header">
+                    <h2 class="section-title"> Parcours Académique</h2>
+                    <p class="section-subtitle">Mon cursus scolaire et universitaire</p>
+                </div>
+                
+                <!-- Timeline des formations -->
+                <div class="timeline">
+                    
+                    <!-- Formation 1 : Licence -->
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025 - 2028 (en cours)</span>
+                            <h3>BUT Réseaux & Télécommunications</h3>
+                            <p class="timeline-location">Université de La Réunion</p>
+                            <p class="timeline-description">
+                                Formation complète en informatique avec spécialisation en développement web et programmation.
+                            </p>
+                            <div class="tags">
+                                <span class="tag">Bash</span>
+                                <span class="tag">C++</span>
+                                <span class="tag">Web</span>
+                                <span class="tag">Paquet Tracer</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 2 : Baccalauréat -->
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-image-container">
+                            <img src="Images/bac.jpeg" alt="Lycée" class="timeline-img">
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025</span>
+                            <h3>Baccalauréat Général</h3>
+                            <p class="timeline-location">Lycée Évariste de Parny - La Réunion</p>
+                            <p class="timeline-description">
+                                Spécialités : Mathématiques et NSI (Numérique et Sciences Informatiques)<br>
+                                Mention : Bien
+                            </p>
+                            <div class="tags">
+                                <span class="tag">Mathématiques</span>
+                                <span class="tag">NSI</span>
+                                <span class="tag">Python</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Formation 3 : Brevet -->
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-image-container">
+                            <img src="Images/brevet.jpeg" alt="Collège" class="timeline-img">
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2022</span>
+                            <h3>Diplôme National du Brevet</h3>
+                            <p class="timeline-location">Collège les Aigrettes - La Réunion</p>
+                            <p class="timeline-description">Mention : Très Bien</p>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </section>
+        
+        <!-- ==================== SECTION EXPÉRIENCES ==================== -->
+        <section id="experience" class="content-section">
+            <div class="section-container">
+                
+                <!-- Titre de la section -->
+                <div class="section-header">
+                    <h2 class="section-title"> Expériences Professionnelles</h2>
+                    <p class="section-subtitle">Mes stages, projets et réalisations</p>
+                </div>
+                
+                <!-- Grille d'expériences -->
+                <div class="experience-grid">
+                    
+                    <!-- Expérience 1 -->
+                    <div class="glass-card experience-card">
+                        <div class="experience-header">
+                            <div class="experience-icon">🏢</div>
+                            <div>
+                                <h3>Stage de découverte - Logistique et gestion de stock</h3>
+                                <p class="experience-company">Norauto - Entrepôt logistique (La Possession) </p>
+                                <span class="experience-date">Mars 2022 (1 semaine)</span>
+                            </div>
+                        </div>
+                        <p class="experience-description">
+                            Stage d'observation réalisé en classe de 3ᵉ au sein de l'entrepôt logistique de Norauto. 
+    J'ai participé aux activités de gestion des stocks, de préparation de commandes et de suivi des livraisons 
+    à l'aide d'outils informatiques.
+                        </p>
+                        <ul class="experience-tasks">
+                            <li>Saisie et mise à jour des stocks sur Excel</li>
+                            <li>Comptage et vérification des articles en entrepôt</li>
+                            <li>Organisation des livraisons</li>
+                            <li>Découverte du fonctionnement d'une chaîne logistique</li>
+                        </ul>
+                        <div class="tags">
+                            <span class="tag">Excel</span>
+                            <span class="tag">Organisation</span>
+                            <span class="tag">Travail en entreprise</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Expérience 2 -->
+                    <div class="glass-card experience-card">
+                        <div class="experience-image-top">
+                            <img src="Images/cisco.png" alt="Projet Cisco">
+                        </div>
+                        <div class="experience-header">
+                            <div class="experience-icon">🎓</div>
+                            <div>
+                                <h3>Projet Universitaire - Configuration d'un réseau local</h3>
+                                <p class="experience-company">Université de La Réunion</p>
+                                <span class="experience-date">Septembre - Novembre 2025 (3 mois)</span>
+                            </div>
+                        </div>
+                        <p class="experience-description">
+                            Lors des TP d'Initiation aux réseaux informatiques, j'ai appris à concevoir, configurer et tester un réseau local
+    en utilisant des switchs Cisco. Les configurations ont été réalisées à la fois sur du matériel réel en salle
+    et via le simulateur Cisco Packet Tracer.
+                        </p>
+                        <ul class="experience-tasks">
+                            <li>Configuration de switchs Cisco (CLI)</li>
+                            <li>Mise en place d'un réseau local (adressage IP, tests de connectivité)</li>
+                            <li>Compréhension de l'architecture matérielle et logique d'un réseau </li>
+                            <li>Travail en équipe lors des travaux pratiques</li>
+                        </ul>
+                        <div class="tags">
+                            <span class="tag">Cisco</span>
+                            <span class="tag">Packet Tracer</span>
+                            <span class="tag">Réseaux</span>
+                            <span class="tag">TCP/IP</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Expérience 3 : Projet 2 SearchFlow -->
+                    <div class="glass-card experience-card">
+                        <div class="experience-image-top">
+                            <img src="Images/SearchFLOW.png" alt="SearchFlow">
+                        </div>
+                        <div class="experience-header">
+                            <div class="experience-icon">🔍</div>
+                            <div>
+                                <h3>Projet Universitaire — SearchFlow (Gestion documentaire)</h3>
+                                <p class="experience-company">SAÉ 2.03 - Université de La Réunion · Chef de projet</p>
+                                <span class="experience-date">2026 (projet en équipe de 4)</span>
+                            </div>
+                        </div>
+                        <p class="experience-description">
+                            Conception et développement de SearchFlow, une application web de gestion documentaire centralisée (GED).
+                            En tant que chef de projet, j'ai coordonné l'équipe et piloté la conception ainsi que la relation client,
+                            pour répondre au besoin de centraliser, organiser et rechercher des documents de façon simple et sécurisée.
+                        </p>
+                        <ul class="experience-tasks">
+                            <li>Coordination de l'équipe et répartition des tâches (front-end, back-end, testeur)</li>
+                            <li>Mise en place du planning (diagramme de Gantt) et du suivi Agile sur Trello</li>
+                            <li>Pilotage de la conception : architecture, base de données, maquettes</li>
+                            <li>Rédaction du document technique et présentation finale au client</li>
+                        </ul>
+                        <div class="tags">
+                            <span class="tag">Gestion de projet</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">MariaDB</span>
+                            <span class="tag">HTML/CSS/JS</span>
+                            <span class="tag">Agile / Trello</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Expérience 4 : Projet 3 GNS3 -->
+                    <div class="glass-card experience-card">
+                        <div class="experience-image-top">
+                            <img src="Images/GNS3_Maquette.png" alt="Projet GNS3">
+                        </div>
+                        <div class="experience-header">
+                            <div class="experience-icon">🛡️</div>
+                            <div>
+                                <h3>Projet Universitaire — Infrastructure réseau sécurisée (GNS3)</h3>
+                                <p class="experience-company">SAÉ 2.01 - Université de La Réunion</p>
+                                <span class="experience-date">2026 (projet en équipe)</span>
+                            </div>
+                        </div>
+                        <p class="experience-description">
+                            Conception et déploiement complet de l'infrastructure réseau virtualisée d'une agence immobilière sous GNS3.
+                            Le cahier des charges imposait un cloisonnement strict entre les pôles métiers, une politique d'accès
+                            asymétrique et une zone démilitarisée (DMZ) pour exposer les services publics en toute sécurité.
+                        </p>
+                        <ul class="experience-tasks">
+                            <li>Élaboration du plan d'adressage IPv4 et segmentation par VLAN</li>
+                            <li>Routage inter-VLAN via un commutateur de niveau 3 (Switch L3)</li>
+                            <li>Déploiement du pare-feu pfSense (DMZ, NAT, accès Internet)</li>
+                            <li>Tests et diagnostic réseau (ping, DNS, analyse des tables MAC)</li>
+                        </ul>
+                        <div class="tags">
+                            <span class="tag">GNS3</span>
+                            <span class="tag">Cisco IOS</span>
+                            <span class="tag">pfSense</span>
+                            <span class="tag">VLAN</span>
+                            <span class="tag">Linux / Debian</span>
+                            <span class="tag">DMZ</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Expérience 5 : Projet personnel -->
+                    <div class="glass-card experience-card">
+                        <div class="experience-image-top">
+                            <img src="Images/portfolio.png" alt="Portfolio">
+                        </div>
+                        <div class="experience-header">
+                            <div class="experience-icon">💡</div>
+                            <div>
+                                <h3>Projet Personnel — Portfolio Web Interactif</h3>
+                                <p class="experience-company">Projet individuel</p>
+                                <span class="experience-date">Décembre 2025 - Aujourd'hui</span>
+                            </div>
+                        </div>
+                        <p class="experience-description">
+                            Conception et réalisation de ce portfolio web personnel au design « glassmorphism », pensé pour présenter
+                            mon parcours, mes projets et mes compétences. Un site responsive et animé, développé entièrement à la main
+                            en HTML, CSS et JavaScript, sans framework.
+                        </p>
+                        <ul class="experience-tasks">
+                            <li>Design « glassmorphism » et identité visuelle (maquette Canva)</li>
+                            <li>Intégration responsive en HTML5 &amp; CSS3 (variables, grid, dégradés animés)</li>
+                            <li>Navigation dynamique entre sections et animations en JavaScript (menu mobile, effets au scroll, cartes 3D au survol)</li>
+                            <li>Versionnage avec Git / GitHub et mise en ligne</li>
+                        </ul>
+                        <div class="tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Responsive</span>
+                            <span class="tag">Git / GitHub</span>
+                            <span class="tag">Canva</span>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </section>
+        
+        <!-- ==================== SECTION COMPÉTENCES ==================== -->
+        <section id="competences" class="content-section">
+            <div class="section-container">
+                
+                <!-- Titre de la section -->
+                <div class="section-header">
+                    <h2 class="section-title"> Compétences</h2>
+                    <p class="section-subtitle">Technologies et langages que je maîtrise</p>
+                </div>
+                
+                <!-- Grille de compétences -->
+                <div class="skills-grid">
+                    
+                    <!-- Catégorie 1 : Langages -->
+                    <div class="glass-card skill-card">
+                        <div class="skill-header">
+                            <span class="skill-icon">💻</span>
+                            <h3>Langages de Programmation</h3>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tool-tag">Python</span>
+                            <span class="tool-tag">HTML5</span>
+                            <span class="tool-tag">CSS3</span>
+                            <span class="tool-tag">Bash</span>
+                            <span class="tool-tag">C/C++</span>
+                            <span class="tool-tag">PHP</span>
+                            <span class="tool-tag">SQL</span>
+                            <span class="tool-tag">JavaScript (bases)</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Catégorie 2 : Compétences Techniques -->
+                    <div class="glass-card skill-card">
+                        <div class="skill-header">
+                            <span class="skill-icon">🌐</span>
+                            <h3>Compétences Techniques</h3>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tool-tag">Réseaux informatiques</span>
+                            <span class="tool-tag">Linux / Ligne de commande</span>
+                            <span class="tool-tag">Analyse réseau</span>
+                            <span class="tool-tag">Configuration switchs Cisco</span>
+                            <span class="tool-tag">TCP/IP</span>
+                            <span class="tool-tag">Adressage IP</span>
+                            <span class="tool-tag">VLAN / Routage inter-VLAN</span>
+                            <span class="tool-tag">Sécurité réseau (DMZ, pare-feu)</span>
+                            <span class="tool-tag">Bases de données relationnelles</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Catégorie 3 : Outils -->
+                    <div class="glass-card skill-card">
+                        <div class="skill-header">
+                            <span class="skill-icon">🔧</span>
+                            <h3>Outils & Technologies</h3>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tool-tag">Git & GitHub</span>
+                            <span class="tool-tag">Visual Studio Code</span>
+                            <span class="tool-tag">Wireshark</span>
+                            <span class="tool-tag">Cisco Packet Tracer</span>
+                            <span class="tool-tag">GNS3</span>
+                            <span class="tool-tag">pfSense</span>
+                            <span class="tool-tag">MariaDB</span>
+                            <span class="tool-tag">VirtualBox</span>
+                            <span class="tool-tag">Linux / Unix</span>
+                            <span class="tool-tag">Raspberry Pi</span>
+                            <span class="tool-tag">Mosquitto (MQTT)</span>
+                            <span class="tool-tag">NetSpot</span>
+                            <span class="tool-tag">Excel</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Catégorie 4 : Méthodologies -->
+                    <div class="glass-card skill-card">
+                        <div class="skill-header">
+                            <span class="skill-icon">📊</span>
+                            <h3>Méthodologies</h3>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tool-tag">POO (notions)</span>
+                            <span class="tool-tag">Travail en projet</span>
+                            <span class="tool-tag">Documentation utilisateur</span>
+                            <span class="tool-tag">Agile (bases)</span>
+                            <span class="tool-tag">Collaboration / travail en groupe</span>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </section>
+        
+        <!-- ==================== SECTION SOFT SKILLS ==================== -->
+        <section id="softskills" class="content-section">
+            <div class="section-container">
+                
+                <!-- Titre de la section -->
+                <div class="section-header">
+                    <h2 class="section-title"> Soft Skills</h2>
+                    <p class="section-subtitle">Mes qualités personnelles et relationnelles</p>
+                </div>
+                
+                <!-- Grille de soft skills -->
+                <div class="softskills-grid">
+                    
+                    <div class="glass-card softskill-card">
+                        <div class="softskill-icon">💬</div>
+                        <h3>Communication & Documentation</h3>
+                        <p>Rédaction claire et structurée de comptes rendus de TP et tutoriels, facilitant la compréhension pour les utilisateurs et les pairs</p>
+                    </div>
+                    
+                    <div class="glass-card softskill-card">
+                        <div class="softskill-icon">🤝</div>
+                        <h3>Travail en équipe</h3>
+                        <p>Collaboration efficace sur les SaÉ et projets en groupe</p>
+                    </div>
+                    
+                    <div class="glass-card softskill-card">
+                        <div class="softskill-icon">🧩</div>
+                        <h3>Résolution de problèmes</h3>
+                        <p>Approche méthodique face aux défis techniques et aux bugs</p>
+                    </div>
+                    
+                    <div class="glass-card softskill-card">
+                        <div class="softskill-icon">🚀</div>
+                        <h3>Autonomie</h3>
+                        <p>Capacité à travailler de manière indépendante</p>
+                    </div>
+                    
+                    <div class="glass-card softskill-card">
+                        <div class="softskill-icon">🔄</div>
+                        <h3>Adaptabilité</h3>
+                        <p>Flexibilité face aux changements et nouvelles situations</p>
+                    </div>
+                    
+                    <div class="glass-card softskill-card">
+                        <div class="softskill-icon">🔍</div>
+                        <h3>Esprit d'analyse</h3>
+                        <p>Décomposition des problèmes complexes en sous-problèmes</p>
+                    </div>
+                    
+                    <div class="glass-card softskill-card">
+                        <div class="softskill-icon">💡</div>
+                        <h3>Créativité</h3>
+                        <p>Solutions innovantes et approches originales</p>
+                    </div>
+                    
+                    <div class="glass-card softskill-card">
+                        <div class="softskill-icon">⏰</div>
+                        <h3>Gestion du temps</h3>
+                        <p>Organisation efficace et respect des délais</p>
+                    </div>
+                    
+                    <div class="glass-card softskill-card">
+                        <div class="softskill-icon">📚</div>
+                        <h3>Curiosité intellectuelle</h3>
+                        <p>Apprentissage continue, implication active dans les matières scientifiques, participation aux exercices et projets</p>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </section>
+        
+        <!-- ==================== SECTION PASSIONS ==================== -->
+        <section id="passions" class="content-section">
+            <div class="section-container">
+                
+                <!-- Titre de la section -->
+                <div class="section-header">
+                    <h2 class="section-title"> Passions & Hobbies</h2>
+                    <p class="section-subtitle">Ce qui me passionne en dehors du code</p>
+                </div>
+                
+                <!-- Grille de hobbies -->
+                <div class="hobbies-grid">
+                    
+                    <div class="glass-card hobby-card">
+                        <div class="hobby-image-container">
+                            <img src="Images/cinema.png" alt="Cinéma" class="hobby-img">
+                        </div>
+                        <h3>Cinéma</h3>
+                        <p>Passion pour le cinéma : visionnage de nombreux films et suivi de mes découvertes via Letterboxd</p>
+                    </div>
+                    
+                    <div class="glass-card hobby-card">
+                        <div class="hobby-image-container">
+                            <img src="Images/newtec.jpeg" alt="Veille teck" class="hobby-img">
+                        </div>
+                        <h3>Veille technologique</h3>
+                        <p>Suivi des dernières tendances en IA, web, cybersécurité et des actualités générales</p>
+                    </div>
+                    
+                    <div class="glass-card hobby-card">
+                        <div class="hobby-image-container">
+                            <img src="Images/videogame.jpeg" alt="Jeux vidéo" class="hobby-img">
+                        </div>
+                        <h3>Jeux vidéo</h3>
+                        <p>Loisir occasionnel, avec un intérêt pour le game design et l'expérience utilisateur</p>
+                    </div>
+                    
+                    <div class="glass-card hobby-card">
+                        <div class="hobby-image-container">
+                            <img src="Images/Rando.jpeg" alt="Sport" class="hobby-img">
+                        </div>
+                        <h3>Sport</h3>
+                        <p>Musculation régulière, pratique du foot occasionnelle et randonnées dans les cirques réunionnais</p>
+                    </div>
+                    
+                    <div class="glass-card hobby-card">
+                        <div class="hobby-image-container">
+                            <img src="Images/IMG_9012.jpeg" alt="Découverte" class="hobby-img">
+                        </div>
+                        <h3>Découverte de La Réunion</h3>
+                        <p>Exploration de la beauté de l'île, de sa culture et de ses paysages</p>
+                    </div>
+                    
+                    <div class="glass-card hobby-card">
+                        <div class="hobby-image-container">
+                            <img src="Images/guitare.jpeg" alt="Musique" class="hobby-img">
+                        </div>
+                        <h3>Musique</h3>
+                        <p>Écoute variée et pratique de la guitare
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- FOOTER -->
+    <footer class="glass-footer">
+        <p>© 2026 MENEGHINI Gabriel - CV réalisé en HTML/CSS/JS</p>
+        <p>Projet universitaire, SaÉ 104 - Université de La Réunion</p>
+    </footer>
+    
+    <!-- Lien vers JavaScript -->
+    <script src="java-script/script.js"></script>
+    
+</body>
+</html>
